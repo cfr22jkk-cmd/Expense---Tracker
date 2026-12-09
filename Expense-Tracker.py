@@ -4,7 +4,7 @@ import os
 from datetime import date
 os.system('cls' if os.name == 'nt' else 'clear')
 
-FILE = 'C:\\Users\\TUF\\Desktop\\Coding Shit\\Python\\Expense-Tracker\\expenses.csv'
+FILE = 'Put the path of where you want your file to be example:(anything.csv)'
 Budget = 100
 
 def load_expense():
